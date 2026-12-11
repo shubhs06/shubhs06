@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Ghansham Acharekar
+# Hi there 👋, I'm Ghansham Acharekar (Shubhs)
 
 ## MERN Stack Developer | Software Engineer
 
@@ -47,7 +47,7 @@ I'm a passionate software developer focused on building scalable and user-friend
 ### 📫 Connect with Me
 
 - 📧 Email: shamacharekar48@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/ghansham-acharekar-76701b252/
+- 💼 LinkedIn: 
 - 🌐 Portfolio: 
 
 ---
