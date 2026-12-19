@@ -47,8 +47,8 @@ I'm a passionate software developer focused on building scalable and user-friend
 ### 📫 Connect with Me
 
 - 📧 Email: shamacharekar48@gmail.com
-- 💼 LinkedIn: 
-- 🌐 Portfolio: 
+- 💼 LinkedIn: https://www.linkedin.com/in/shubhs-a-60436b421/
+- 🌐 Portfolio: https://myportfolio-8ua4nkbrn-shubh21.vercel.app
 
 ---
 
